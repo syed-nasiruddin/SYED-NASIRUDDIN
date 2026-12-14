@@ -18,13 +18,17 @@ I'm currently building my programming foundations, strengthening my problem-solv
 - **Tools:** VS Code, Git, GitHub
 - **AI/ML:** TensorFlow, OpenCV, MediaPipe
 
-### 🚀 Projects
-- Simple calculator - python
-- Student Marks Calculator – Python
-- Student Grade Calculator - python
-- Expense Tracker – Python
-- Indian Sign Language Detection and Recognition – Deep Learning
+## 🚀 Projects
 
+### 🐍 Python Projects
+- [Python Simple Calculator](https://github.com/syed-nasiruddin/Python-simple-calculator) – Interactive calculator using functions, loops and conditional statements.
+- [Student Marks Calculator](https://github.com/syed-nasiruddin/student-marks-calculator) – Calculates total marks and percentage.
+- [Student Grade Calculator](https://github.com/syed-nasiruddin/student_grade_calculator) – Calculates student grades based on marks and percentage.
+- **Expense Tracker – Python** – Personal expense tracking application.
+
+### 🤖 AI & Deep Learning Projects
+- **Indian Sign Language Detection and Recognition** – Deep learning project using MediaPipe and CNN for sign language recognition.
+  
 ### 📚 Current Goals
 - Build strong programming fundamentals.
 - Solve coding problems consistently.
